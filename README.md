@@ -6,7 +6,7 @@ A responsive static portfolio website built with HTML, CSS, and vanilla JavaScri
 - `index.html` — website content and page structure
 - `styles.css` — responsive styling and visual design
 - `script.js` — project filters, case-study dialogs, and mobile navigation
-- `assets/` — favicon and profile image placeholder
+- `assets/` — favicon, professional profile photograph, and project screenshots
 
 ## Preview locally
 Open `index.html` in a modern browser. No build step or package installation is required.
@@ -24,9 +24,9 @@ For a personal account site at `https://felicite90.github.io/`, the repository m
 Official instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 
 ## Personalize before publishing
-- Replace the photo placeholder in the About section with a professional portrait. Add the image under `assets/` and update the `profile-placeholder` block in `index.html`.
+- The About section now uses `assets/profile-photo.webp` as the professional portrait. Replace that file if you want to use a different photo.
 - Add your CV PDF and update the "Request my CV" link if you want visitors to download it directly.
-- Add actual dashboard screenshots and links to the corresponding project files/repositories. The current abstract dashboard artwork is illustrative, not a screenshot of your actual work.
+- The Marketing Campaign project now uses your supplied screenshot at `assets/projects/marketing-campaign-dashboard.webp`. Add further project screenshots to `assets/projects/` and update the matching project card in `index.html`. Other project cards still use illustrative artwork until their screenshots are supplied.
 - Add dataset sources and verified findings to each case study. Do not add estimates or results that are not supported by your analysis.
 - Confirm your LinkedIn URL opens the correct profile before publishing. If LinkedIn's public URL uses a different spelling/slug, update it in `index.html`.
 
