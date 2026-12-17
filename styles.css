@@ -50,3 +50,37 @@
     height: 205px;
   }
 }
+
+
+/* Make project dashboard images fill their cards */
+.project-screenshot {
+    display: block;
+    width: 100%;
+    height: 220px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+}
+
+.project-screenshot img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Responsive image sizing */
+@media (max-width: 768px) {
+    .project-screenshot {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-screenshot {
+        height: 180px;
+    }
+}
